@@ -68,8 +68,8 @@ PASSAGES = {
         ("Jesus Endured Death", ["Mark 15:33-47"]),
     ],
     "15-peace-on-earth": [
-        ("The Savior Is Born", ["Luke 2:1-7"]),
-        ("The Savior Is Proclaimed", ["Luke 2:8-20"]),
+        ("Good News Draws Us In", ["Luke 2:1-14"]),
+        ("Good News Sends Us Out", ["Luke 2:15-20"]),
     ],
 }
 
