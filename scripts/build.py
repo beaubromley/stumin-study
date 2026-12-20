@@ -31,7 +31,10 @@ def esc(s):
 
 # Lessons for sessions that have no Drive guide yet, attached to the schedule by date.
 # slug -> session date. These sort after the Drive-linked lessons.
-DATED_LESSONS = {"14-he-breathed-his-last": "2026-11-15"}
+DATED_LESSONS = {
+    "14-he-breathed-his-last": "2026-11-15",
+    "15-peace-on-earth": "2026-12-20",
+}
 
 
 def slug_for(session, order):
@@ -552,7 +555,7 @@ def render_index(curriculum, studied):
         f'<div class="note"><strong>{len(set(studied.values()))} sessions</strong> have the full four-section '
         "study (scripture, context, commentary, questions) plus a deeper-study block. Those are "
         "the weeks with linked lesson guides &mdash; Aug 16 through Nov 1, 2026 &mdash; plus "
-        "Nov 15. Everything else after that is listed here with its passage and main point, ready to fill in when the guides "
+        "Nov 15 and Dec 20. Everything else after that is listed here with its passage and main point, ready to fill in when the guides "
         f"land. Earlier years ({esc(older[-1]['year'])} through {esc(older[0]['year'])}) are in "
         'the <a href="archive.html">archive</a>.</div>',
     ]

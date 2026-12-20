@@ -27,9 +27,9 @@ each session that has a lesson guide.
   view while the commentary and questions scroll beside it. Below that it collapses to a
   single column in reading order. Prev/next buttons appear above and below each lesson.
 
-Currently 14 sessions have full notes: **Aug 16 – Nov 1, 2026** (the weeks the spreadsheet
-has Drive links for) plus **Nov 15** (*He Breathed His Last*), which has no guide yet and is
-attached to the schedule by date via `DATED_LESSONS` in `scripts/build.py`. Later sessions are listed on the index with their passage
+Currently 15 sessions have full notes: **Aug 16 – Nov 1, 2026** (the weeks the spreadsheet
+has Drive links for) plus **Nov 15** (*He Breathed His Last*) and **Dec 20** (*Peace On Earth*),
+which are attached to the schedule by date via `DATED_LESSONS` in `scripts/build.py`. Later sessions are listed on the index with their passage
 and main point, ready to fill in when the guides are published.
 
 `CURRENT_YEAR` at the top of `scripts/build.py` decides which worksheet is the index and

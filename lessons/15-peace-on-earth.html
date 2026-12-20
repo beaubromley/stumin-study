@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peace On Earth &middot; StuMin Study</title>
+<meta name="description" content="Recognizing the wonder of Jesus's birth changes how we celebrate Christmas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>📖</text></svg>">
+<style>
+:root{
+  --bg:#fbfaf7; --panel:#ffffff; --ink:#1c1b19; --muted:#5d5a54; --faint:#8a857c;
+  --line:#e4e0d8; --accent:#b4472f; --accent-soft:#f6e9e4; --accent-2:#3c6e63;
+  --shadow:0 1px 2px rgba(28,27,25,.05), 0 8px 24px rgba(28,27,25,.05);
+  --radius:12px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#14140f; --panel:#1c1c18; --ink:#eceae4; --muted:#a8a49b; --faint:#807b72;
+    --line:#2e2e28; --accent:#e08e6f; --accent-soft:#2b201c; --accent-2:#7fb5a6;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.3);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#14140f; --panel:#1c1c18; --ink:#eceae4; --muted:#a8a49b; --faint:#807b72;
+  --line:#2e2e28; --accent:#e08e6f; --accent-soft:#2b201c; --accent-2:#7fb5a6;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.3);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:15.5px/1.68 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  letter-spacing:-.003em;
+}
+.wrap{max-width:92rem;margin:0 auto;padding:0 2rem}
+a{color:var(--accent);text-underline-offset:2px}
+h1,h2,h3,.ui{font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1{font-size:1.85rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 .4rem}
+h2{font-size:1.15rem;letter-spacing:-.01em;margin:0}
+h3{font-size:1rem;margin:0 0 .35rem}
+
+header.site{border-bottom:1px solid var(--line);background:var(--panel)}
+header.site .wrap{padding-top:1.5rem;padding-bottom:1.5rem}
+.kicker{font:600 .7rem/1 "Inter",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 .6rem}
+.sub{color:var(--muted);margin:.35rem 0 0;font-size:.95rem}
+.backlink{display:inline-block;font:500 .82rem/1 "Inter",sans-serif;color:var(--muted);text-decoration:none;margin-bottom:1rem}
+.backlink:hover{color:var(--accent)}
+
+/* ---- index ---- */
+.yearnav{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.25rem 0 0}
+.yearnav a{
+  font:500 .8rem/1 "Inter",sans-serif;text-decoration:none;color:var(--muted);
+  border:1px solid var(--line);border-radius:99px;padding:.42rem .8rem;background:var(--panel);
+}
+.yearnav a.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.volume{margin:2.5rem 0 0}
+.volume h2{font-size:1.3rem;letter-spacing:-.015em}
+.keyverse{
+  border-left:3px solid var(--accent);background:var(--accent-soft);
+  padding:.7rem .9rem;margin:.75rem 0 0;border-radius:0 8px 8px 0;
+  font-size:.92rem;color:var(--ink);
+}
+.unit{
+  font:600 .72rem/1 "Inter",sans-serif;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--faint);margin:1.75rem 0 .6rem;padding-bottom:.4rem;border-bottom:1px solid var(--line);
+}
+ol.sessions{list-style:none;margin:0;padding:0}
+li.session{
+  display:grid;grid-template-columns:5.5rem 1fr;gap:.9rem;align-items:start;
+  padding:.8rem 0;border-bottom:1px solid var(--line);
+}
+li.session:last-child{border-bottom:0}
+.when{font:500 .78rem/1.4 "Inter",sans-serif;color:var(--faint);padding-top:.15rem}
+.when .no{color:var(--accent);font-weight:600}
+.stitle{font-family:"Inter",sans-serif;font-weight:600;font-size:1rem;letter-spacing:-.01em}
+.stitle a{text-decoration:none}
+.stitle a:hover{text-decoration:underline}
+.point{color:var(--muted);font-size:.92rem;margin:.15rem 0 0;max-width:58rem}
+.passage{font:500 .78rem/1.4 "Inter",sans-serif;color:var(--accent-2);margin:.3rem 0 0}
+.tag{
+  display:inline-block;font:600 .62rem/1 "Inter",sans-serif;letter-spacing:.07em;text-transform:uppercase;
+  border:1px solid var(--line);border-radius:99px;padding:.28rem .5rem;color:var(--faint);margin-left:.4rem;vertical-align:2px;
+}
+.tag.study{border-color:var(--accent);color:var(--accent)}
+li.brk{padding:.55rem 0;border-bottom:1px solid var(--line);color:var(--faint);font:500 .82rem/1.4 "Inter",sans-serif}
+.note{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin:1.25rem 0 0;font-size:.9rem;color:var(--muted);box-shadow:var(--shadow);
+  max-width:62rem;
+}
+
+/* ---- lesson ---- */
+.lessonhead{background:var(--panel);border-bottom:1px solid var(--line)}
+.lessonhead .wrap{padding-top:1.25rem;padding-bottom:1.5rem}
+.mainpoint{
+  max-width:62rem;
+  border-left:3px solid var(--accent);background:var(--accent-soft);
+  padding:.75rem .95rem;border-radius:0 8px 8px 0;margin:1rem 0 0;
+  font-size:1.02rem;
+}
+.meta{font:500 .8rem/1.5 "Inter",sans-serif;color:var(--faint);margin:.6rem 0 0}
+.meta a{color:var(--accent-2)}
+nav.sections{
+  position:sticky;top:0;z-index:5;background:var(--bg);
+  border-bottom:1px solid var(--line);
+}
+nav.sections .wrap{display:flex;gap:.3rem;overflow-x:auto;padding-top:.55rem;padding-bottom:.55rem}
+nav.sections a{
+  white-space:nowrap;font:600 .75rem/1 "Inter",sans-serif;text-decoration:none;color:var(--muted);
+  padding:.45rem .7rem;border-radius:99px;
+}
+nav.sections a:hover{background:var(--accent-soft);color:var(--accent)}
+section{padding:2.25rem 0 0}
+.shead{
+  font:700 .72rem/1 "Inter",sans-serif;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 1rem;
+}
+.block{margin:0 0 1.75rem}
+.blocktitle{
+  font:600 .95rem/1.3 "Inter",sans-serif;letter-spacing:-.01em;margin:0 0 .5rem;
+}
+.ref{
+  font:600 .78rem/1 "Inter",sans-serif;letter-spacing:.04em;color:var(--faint);
+  margin:0 0 .5rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;
+}
+.ref a{font-weight:500;text-decoration:none;border-bottom:1px solid var(--line)}
+.scripture{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;box-shadow:var(--shadow);
+  font:1.02rem/1.8 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  letter-spacing:-.003em;
+}
+.scripture p{margin:0}
+.scripture .v{
+  font:600 .62rem/1 "Inter",sans-serif;color:var(--accent);
+  vertical-align:.35em;margin-right:.15rem;
+}
+.attrib{font:400 .74rem/1.5 "Inter",sans-serif;color:var(--faint);margin:.6rem 0 0}
+.cmt{margin:0 0 1.15rem}
+.cmt .ref{margin-bottom:.2rem}
+.cmt p{margin:0;color:var(--ink)}
+details.q{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);
+  margin:0 0 .6rem;box-shadow:var(--shadow);overflow:hidden;
+}
+details.q>summary{
+  cursor:pointer;list-style:none;padding:.85rem 1rem;
+  font:600 .95rem/1.45 "Inter",sans-serif;letter-spacing:-.005em;
+  display:flex;gap:.6rem;align-items:flex-start;
+}
+details.q>summary::-webkit-details-marker{display:none}
+details.q>summary::before{
+  content:"+";color:var(--accent);font-weight:700;line-height:1.45;flex:none;
+}
+details.q[open]>summary::before{content:"\2212"}
+details.q>summary:hover{background:var(--accent-soft)}
+details.q .ans{padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.96rem}
+details.deep{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+details.deep>summary{
+  cursor:pointer;list-style:none;padding:1rem 1.15rem;
+  font:600 1rem/1.3 "Inter",sans-serif;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details.deep>summary::-webkit-details-marker{display:none}
+details.deep>summary .hint{font:500 .75rem/1 "Inter",sans-serif;color:var(--faint);flex:none}
+details.deep>summary .hint::after{content:"open"}
+details.deep[open]>summary .hint::after{content:"close"}
+details.deep[open]>summary{border-bottom:1px solid var(--line)}
+.deepbody{padding:1.15rem}
+.deepbody h3{
+  font:700 .7rem/1 "Inter",sans-serif;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--faint);margin:1.6rem 0 .6rem;
+}
+.deepbody h3:first-child{margin-top:0}
+.deepbody ul{margin:0;padding-left:1.1rem}
+.deepbody li{margin:0 0 .45rem;font-size:.96rem}
+.word{border-left:2px solid var(--line);padding-left:.85rem;margin:0 0 .8rem}
+.word .term{font-size:1.1rem;font-weight:600}
+.word .translit{font:600 .8rem/1 "Inter",sans-serif;color:var(--accent);margin-left:.4rem}
+.word .lang{font:500 .68rem/1 "Inter",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-left:.4rem}
+.word p{margin:.3rem 0 0;font-size:.94rem;color:var(--muted)}
+.hardq{margin:0 0 .9rem}
+.hardq .t{font:600 .93rem/1.4 "Inter",sans-serif;margin:0 0 .2rem}
+.hardq p{margin:0;font-size:.94rem;color:var(--muted)}
+.xref{display:grid;grid-template-columns:minmax(8rem,auto) 1fr;gap:.3rem .9rem;font-size:.93rem}
+.xref .r{font:600 .82rem/1.6 "Inter",sans-serif}
+.xref .n{color:var(--muted)}
+/* Scripture sits in its own column on wide screens and stays put while the
+   commentary and questions scroll beside it. */
+main.lesson{display:grid;grid-template-columns:1fr;gap:0}
+@media (min-width:72rem){
+  main.lesson{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 3.5rem;align-items:start}
+  main.lesson .col-left{
+    position:sticky;top:3.3rem;max-height:calc(100vh - 4.5rem);
+    overflow-y:auto;overscroll-behavior:contain;padding-right:.9rem;
+  }
+  main.lesson .col-left::-webkit-scrollbar{width:8px}
+  main.lesson .col-left::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px}
+  main.lesson .col-right>section:first-child{padding-top:2.25rem}
+}
+
+/* prev / next */
+.navbtn{
+  display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;
+  font:600 .82rem/1 "Inter",sans-serif;color:var(--ink);background:var(--panel);
+  border:1px solid var(--line);border-radius:99px;padding:.55rem .9rem;
+}
+.navbtn:hover{border-color:var(--accent);color:var(--accent)}
+.navbtn.off{opacity:.35;pointer-events:none}
+.navbtn .lbl{max-width:15rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toppager{
+  display:flex;align-items:center;gap:.6rem;margin:1.1rem 0 0;flex-wrap:wrap;
+}
+.toppager .count{
+  font:600 .72rem/1 "Inter",sans-serif;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--faint);margin-left:auto;
+}
+.pager{
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:3rem 0 0;
+  padding-top:1.25rem;border-top:1px solid var(--line);
+}
+.pager .navbtn{padding:.7rem 1.1rem}
+.pager .dir{display:block;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:.15rem}
+.pager .navbtn .lbl{max-width:18rem}
+.pager .stack{display:flex;flex-direction:column}
+.pager .nx{text-align:right}
+footer.site{
+  margin-top:3.5rem;border-top:1px solid var(--line);background:var(--panel);
+}
+footer.site .wrap{padding:1.5rem 1.25rem;font:400 .8rem/1.6 "Inter",sans-serif;color:var(--faint)}
+@media (max-width:34rem){
+  .wrap{padding:0 1.25rem}
+  .navbtn .lbl,.pager .navbtn .lbl{max-width:9rem}
+  li.session{grid-template-columns:1fr;gap:.15rem}
+  .when{padding-top:0}
+  .xref{grid-template-columns:1fr;gap:.1rem}
+  .xref .n{margin-bottom:.5rem}
+}
+@media print{
+  nav.sections,.pager,.backlink{display:none}
+  details.q,details.deep{border:0;box-shadow:none}
+  details.q .ans{display:block}
+}
+</style>
+</head>
+<body>
+<header class="lessonhead"><div class="wrap">
+<a class="backlink" href="../index.html">&larr; All sessions</a>
+<p class="kicker">Unit Christmas Bonus &middot; Session </p>
+<h1>Peace On Earth</h1>
+<div class="mainpoint">Recognizing the wonder of Jesus's birth changes how we celebrate Christmas.</div>
+<p class="meta">2026-12-20 &middot; Luke 2 &middot; <a href="https://drive.google.com/file/d/10R5gfM48ChspfmKXBf40c2hIvNJwqVcI/view?usp=drive_link" target="_blank" rel="noopener">Lesson PDF</a></p>
+<div class="toppager">
+<a class="navbtn" href="14-he-breathed-his-last.html">&larr; <span class="lbl">He Breathed His Last</span></a>
+<span class="navbtn off nx"><span class="lbl">Last lesson</span> &rarr;</span>
+<span class="count">Session 15 of 15</span>
+</div>
+</div></header>
+<nav class="sections"><div class="wrap">
+<a href="#scripture">Scripture</a><a href="#context">Context</a>
+<a href="#commentary">Commentary</a><a href="#questions">Questions</a>
+<a href="#deeper">Deeper study</a>
+</div></nav>
+<main class="wrap lesson">
+<div class="col-left">
+<section id="scripture"><p class="shead">Scripture</p>
+<div class="block">
+<div class="blocktitle">The Savior Is Born</div>
+<div class="ref">Luke 2:1-7<a href="https://www.biblegateway.com/passage/?search=Luke+2:1-7&version=ESV" target="_blank" rel="noopener">read in ESV &rarr;</a></div>
+<div class="scripture"><p><span class="v">1</span>Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled. <span class="v">2</span>This was the first enrollment made when Quirinius was governor of Syria. <span class="v">3</span>All went to enroll themselves, everyone to his own city. <span class="v">4</span>Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David; <span class="v">5</span>to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant. <span class="v">6</span>While they were there, the day had come for her to give birth. <span class="v">7</span>She gave birth to her firstborn son. She wrapped him in bands of cloth, and laid him in a feeding trough, because there was no room for them in the inn. </p></div>
+</div>
+<div class="block">
+<div class="blocktitle">The Savior Is Proclaimed</div>
+<div class="ref">Luke 2:8-20<a href="https://www.biblegateway.com/passage/?search=Luke+2:8-20&version=ESV" target="_blank" rel="noopener">read in ESV &rarr;</a></div>
+<div class="scripture"><p><span class="v">8</span>There were shepherds in the same country staying in the field, and keeping watch by night over their flock. <span class="v">9</span>Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified. <span class="v">10</span>The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people. <span class="v">11</span>For there is born to you today, in David’s city, a Savior, who is Christ the Lord. <span class="v">12</span>This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.” <span class="v">13</span>Suddenly, there was with the angel a multitude of the heavenly army praising God, and saying, <span class="v">14</span>“Glory to God in the highest,
+on earth peace, good will toward men.” <span class="v">15</span>When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.” <span class="v">16</span>They came with haste, and found both Mary and Joseph, and the baby was lying in the feeding trough. <span class="v">17</span>When they saw it, they publicized widely the saying which was spoken to them about this child. <span class="v">18</span>All who heard it wondered at the things which were spoken to them by the shepherds. <span class="v">19</span>But Mary kept all these sayings, pondering them in her heart. <span class="v">20</span>The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them. </p></div>
+</div>
+<p class="attrib">World English Bible &mdash; public domain.</p>
+</section>
+</div>
+<div class="col-right">
+<section id="context"><p class="shead">Context</p>
+<p>Luke is the Gospel writer who places Jesus's birth inside world history. Chapter 2 opens with an emperor, a census and a governor, and only then moves to a young couple from Nazareth. Luke wants Theophilus, and us, to know that this happened at a real time in a real place, under a real government. The ruler who thinks he is moving the world is actually moving people to Bethlehem so that a prophecy can be kept.</p>
+<p>Joseph and Mary make a roughly 90-mile trip from Galilee to Bethlehem, David's town, because Joseph is of David's line. Mary is close to delivery. Luke is quiet about the hardship and says only that the days were completed, she gave birth, and the baby was laid in a feeding trough. The King of kings arrives with no palace, no announcement to officials, and no crowd.</p>
+<p>The news goes first to shepherds working the night shift in the fields near Bethlehem. Shepherds were ordinary working people, and David had been one. The angel's message is addressed to them as a public announcement of good news for all the people, and their response is to go, see, tell and praise. Everything in the chapter points at the same question: when God's promised Savior arrives, what do you do with it?</p>
+</section>
+<section id="commentary"><p class="shead">Commentary</p>
+<div class="cmt"><div class="ref">Luke 2:1-3</div><p>Caesar Augustus decrees a census "of all the world," meaning the Roman world. It is a tax measure, a reminder of who owns whom. Luke uses the empire's power as the backdrop and then shows who is really directing events.</p></div>
+<div class="cmt"><div class="ref">Luke 2:4-5</div><p>Joseph goes up to "David's city, which is called Bethlehem." Micah 5:2 had named this small town centuries earlier as the birthplace of the one who would rule Israel. Mary, still pledged to him and pregnant, goes along.</p></div>
+<div class="cmt"><div class="ref">Luke 2:6-7</div><p>"She gave birth to her firstborn son." The detail is plain and deliberate. He is wrapped in strips of cloth and laid in a manger because "there was no room for them in the inn." The word translated "inn" most likely means a guest room, so the picture is a crowded family house, not a hotel turning them away. Either way, the Son of God starts at the bottom.</p></div>
+<div class="cmt"><div class="ref">Luke 2:8-9</div><p>Shepherds are "staying in the field, and keeping watch" at night. The glory of the Lord shines around them and they are terrified. In Scripture, an encounter with God's glory is never casual, and these are the first to see it at Christ's birth.</p></div>
+<div class="cmt"><div class="ref">Luke 2:10-12</div><p>"Don't be afraid, for behold, I bring you good news of great joy which will be to all the people." The angel gives three titles in one breath: Savior, Christ, Lord. Then he gives a sign that sounds almost absurd for such a person: a baby wrapped up and lying in a feeding trough.</p></div>
+<div class="cmt"><div class="ref">Luke 2:13-14</div><p>A multitude of the heavenly army appears and praises God: "Glory to God in the highest, on earth peace, good will toward men." Glory goes up to God, and peace comes down to people. The peace is not a mood or the absence of conflict. It is the settled relationship with God that this child came to make possible.</p></div>
+<div class="cmt"><div class="ref">Luke 2:15-16</div><p>The shepherds don't debate. "Let's go to Bethlehem, now, and see this thing that has happened." They go with haste and find everything just as they were told. Faith here is a plain decision to act on what God has said.</p></div>
+<div class="cmt"><div class="ref">Luke 2:17-18</div><p>They publicize widely what was told them about this child, and all who hear it wonder at it. The first evangelists in Luke are night-shift shepherds telling what they saw and heard. They don't have a title, a training or a platform. They have good news.</p></div>
+<div class="cmt"><div class="ref">Luke 2:19</div><p>"But Mary kept all these sayings, pondering them in her heart." Alongside the shepherds who tell it, Luke gives us Mary, who holds it. Both responses are held up as right: speak what you know, and treasure it quietly.</p></div>
+<div class="cmt"><div class="ref">Luke 2:20</div><p>The shepherds return "glorifying and praising God for all the things that they had heard and seen, just as it was told them." They go back to ordinary work, but they go back changed. That is the chapter's picture of what Christmas should do to a person.</p></div>
+</section>
+<section id="questions"><p class="shead">Questions</p>
+<details class="q"><summary>Why do you think Luke starts with Caesar Augustus and a census?</summary><div class="ans">To anchor the story in history and to show who is actually in charge. Augustus thinks he is counting his subjects. God is using the decree to get Joseph and Mary to Bethlehem, just as Micah said. Powerful people carry out God's plan without knowing it, which is a comfort when the world feels out of control.</div></details>
+<details class="q"><summary>What stands out to you about where and how Jesus was born?</summary><div class="ans">Everything about it is humble. A small town, a feeding trough, no room in the guest space. The one who made everything came into the world with nothing to show for it. It tells us that God does not wait for the right conditions or the right people, and that Jesus knows what it is to be poor and overlooked.</div></details>
+<details class="q"><summary>Why do you think the angels announced the birth to shepherds first?</summary><div class="ans">Because the good news is for everyone, starting with people the world did not notice. The shepherds had no standing and no influence, and God chose them anyway. It also fits David's story: Israel's greatest king began as a shepherd in the same hills. Nobody is too ordinary for this news.</div></details>
+<details class="q"><summary>The angel says this is "good news of great joy for all the people." What makes it good news?</summary><div class="ans">He gives the answer in the next verse: a Savior has been born, who is Christ the Lord. We need a Savior because we cannot fix our own sin and brokenness. A baby in a manger is already the answer to that problem, and it is for all people, not one group.</div></details>
+<details class="q"><summary>What does the angels' song mean by "peace on earth"?</summary><div class="ans">Not the end of wars or a quiet holiday season. It is peace with God, brought by the child who would grow up to die and rise for us. That is why Paul can say we have peace with God through Jesus (Romans 5:1). The angels are announcing that the barrier between us and God is about to be removed.</div></details>
+<details class="q"><summary>How did the shepherds respond, and what can we learn from it?</summary><div class="ans">They went right away, found Jesus, told others, and went back praising God. They did not wait until they had everything figured out. Believing, seeing, telling and worshiping all belong together.</div></details>
+<details class="q"><summary>How can recognizing the wonder of Jesus's birth change the way we celebrate Christmas?</summary><div class="ans">It moves our attention from what we get to who came. We can slow down like Mary and think about what it means that God became a child for us, and we can go and tell it like the shepherds. Practical things: set aside time to read Luke 2 with family, serve someone who can't repay you, and make sure the gifts and events do not crowd out the point of the day.</div></details>
+</section>
+<section id="deeper"><p class="shead">Deeper study</p>
+<details class="deep"><summary>Themes, hard questions, word studies, cross-references<span class="hint"></span></summary><div class="deepbody">
+<h3>Summary</h3><p>Caesar Augustus orders a census, and Joseph takes Mary from Nazareth to Bethlehem, where Jesus is born and laid in a manger. An angel announces the birth to shepherds in the fields as good news of great joy for all people, naming the child Savior, Christ and Lord. A multitude of angels praises God and proclaims peace on earth. The shepherds go to Bethlehem, find the baby as they were told, spread the news and return glorifying God, while Mary treasures it all in her heart.</p>
+<h3>Themes in the bigger story</h3><ul>
+<li>God at work behind the powers of the world: the decree of an emperor serves the promise of a prophet.</li>
+<li>The humility of the incarnation: the Lord of all arrives in poverty and obscurity.</li>
+<li>Good news for all people, announced first to the overlooked.</li>
+<li>Peace with God as the heart of the Christmas message.</li>
+<li>Two faithful responses: going and telling, and treasuring and pondering.</li>
+</ul>
+<h3>Hard or debated</h3>
+<div class="hardq"><p class="t">The census and Quirinius</p><p>Luke 2:2 says this was the first census while Quirinius was governor of Syria. Josephus puts a well-known census under Quirinius in AD 6, which seems too late for Herod's reign. Proposed solutions include an earlier term or role for Quirinius, a registration begun under Herod and finished later, or a different reading of the Greek word for first. Scholars still debate it, and none of it affects what Luke is claiming about Jesus.</p></div>
+<div class="hardq"><p class="t">No room in the inn</p><p>The Greek word kataluma is used elsewhere for the guest room where Jesus eats the Last Supper. Many scholars think Joseph and Mary were in a crowded family home, with the baby placed in the lower area where animals were kept at night. The traditional picture of a turned-away couple at a hotel is more of a later tradition than what Luke says. The key point stands either way: Jesus was born in a humble setting.</p></div>
+<div class="hardq"><p class="t">"Men with whom he is pleased"</p><p>The World English Bible reads "good will toward men," following the older tradition, while most modern translations say something like "peace among those with whom he is pleased." The difference comes down to a single letter in the Greek manuscripts. On the second reading, the peace is not earned by the good. It means the peace rests on God's gracious choice, and it is a gift.</p></div>
+<div class="hardq"><p class="t">The date of Christmas</p><p>The Bible never gives a date, and the tradition of December 25 arose later in the church. Luke's mention of shepherds in the fields at night is sometimes used to argue for a spring or autumn birth, though the evidence is uncertain. It does not change the fact of the incarnation.</p></div>
+<h3>Key words</h3>
+<div class="word"><span class="term">εὐαγγελίζομαι</span><span class="translit">euangelizomai</span><span class="lang">Greek</span><p>"I bring good news" (v. 10). The word is a verb form of the one that gives us evangelize and gospel. The angel is the first evangelist in Luke's story, and the shepherds then carry the news on.</p></div>
+<div class="word"><span class="term">σωτήρ</span><span class="translit">sōtēr</span><span class="lang">Greek</span><p>"Savior" (v. 11). The title was used for Caesar and for pagan gods. Luke is making a point: the real Savior is not in a palace in Rome but in a manger in Bethlehem.</p></div>
+<div class="word"><span class="term">εἰρήνη</span><span class="translit">eirēnē</span><span class="lang">Greek</span><p>"Peace" (v. 14). It carries the Hebrew sense of shalom: wholeness, well-being and right relationship, not only the absence of conflict.</p></div>
+<div class="word"><span class="term">κατάλυμα</span><span class="translit">kataluma</span><span class="lang">Greek</span><p>Translated "inn" in v. 7. It means a place to lodge or a guest room, and it is the same word Luke uses in 22:11 for the upper room. This is why many scholars think a family home is in view.</p></div>
+<h3>Elsewhere in Scripture</h3><div class="xref">
+<div class="r"><a href="https://www.biblegateway.com/passage/?search=Micah+5:2&version=ESV" target="_blank" rel="noopener">Micah 5:2</a></div><div class="n">Bethlehem named as the birthplace of the future ruler of Israel.</div>
+<div class="r"><a href="https://www.biblegateway.com/passage/?search=Isaiah+9:6-7&version=ESV" target="_blank" rel="noopener">Isaiah 9:6-7</a></div><div class="n">A child born and a son given, named Prince of Peace, whose government will have no end.</div>
+<div class="r"><a href="https://www.biblegateway.com/passage/?search=Luke+1:30-33&version=ESV" target="_blank" rel="noopener">Luke 1:30-33</a></div><div class="n">Gabriel's promise to Mary about the son who will reign on David's throne.</div>
+<div class="r"><a href="https://www.biblegateway.com/passage/?search=John+1:14&version=ESV" target="_blank" rel="noopener">John 1:14</a></div><div class="n">The Word became flesh and lived among us.</div>
+<div class="r"><a href="https://www.biblegateway.com/passage/?search=Galatians+4:4-5&version=ESV" target="_blank" rel="noopener">Galatians 4:4-5</a></div><div class="n">God sent His Son, born of a woman, when the fullness of time had come.</div>
+<div class="r"><a href="https://www.biblegateway.com/passage/?search=Philippians+2:5-8&version=ESV" target="_blank" rel="noopener">Philippians 2:5-8</a></div><div class="n">He emptied Himself, taking the form of a servant, humbled to death on a cross.</div>
+<div class="r"><a href="https://www.biblegateway.com/passage/?search=Romans+5:1&version=ESV" target="_blank" rel="noopener">Romans 5:1</a></div><div class="n">Having been justified by faith, we have peace with God through Jesus.</div>
+</div></div></details></section>
+<div class="pager">
+<a class="navbtn" href="14-he-breathed-his-last.html"><span class="stack"><span class="dir">Previous</span><span class="lbl">&larr; He Breathed His Last</span></span></a>
+<span></span>
+</div>
+</div></main>
+<footer class="site"><div class="wrap">
+Scripture quotations are from the <strong>World English Bible</strong> (public domain).
+Session titles, main points, and the schedule come from the
+<a href="https://docs.google.com/spreadsheets/d/1l0UIR4H1loPhVq1g0x2ELORtiWrhULQk/edit" target="_blank" rel="noopener">StuMin Scope &amp; Sequence</a>
+(Lifeway curriculum); the context, commentary, questions, and deeper-study notes on this
+site are original summaries written for group prep, not reproductions of the lesson guides.
+</div></footer>
+</body>
+</html>

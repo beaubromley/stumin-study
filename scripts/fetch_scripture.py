@@ -67,6 +67,10 @@ PASSAGES = {
         ("Jesus Endured Torture", ["Mark 15:16-20", "Mark 15:29-32"]),
         ("Jesus Endured Death", ["Mark 15:33-47"]),
     ],
+    "15-peace-on-earth": [
+        ("The Savior Is Born", ["Luke 2:1-7"]),
+        ("The Savior Is Proclaimed", ["Luke 2:8-20"]),
+    ],
 }
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "scripture.json")

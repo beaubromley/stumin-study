@@ -1416,5 +1416,127 @@
     }
    ]
   }
+ ],
+ "15-peace-on-earth": [
+  {
+   "title": "The Savior Is Born",
+   "passages": [
+    {
+     "reference": "Luke 2:1-7",
+     "verses": [
+      {
+       "chapter": 2,
+       "verse": 1,
+       "text": "Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled."
+      },
+      {
+       "chapter": 2,
+       "verse": 2,
+       "text": "This was the first enrollment made when Quirinius was governor of Syria."
+      },
+      {
+       "chapter": 2,
+       "verse": 3,
+       "text": "All went to enroll themselves, everyone to his own city."
+      },
+      {
+       "chapter": 2,
+       "verse": 4,
+       "text": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David;"
+      },
+      {
+       "chapter": 2,
+       "verse": 5,
+       "text": "to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant."
+      },
+      {
+       "chapter": 2,
+       "verse": 6,
+       "text": "While they were there, the day had come for her to give birth."
+      },
+      {
+       "chapter": 2,
+       "verse": 7,
+       "text": "She gave birth to her firstborn son. She wrapped him in bands of cloth, and laid him in a feeding trough, because there was no room for them in the inn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Savior Is Proclaimed",
+   "passages": [
+    {
+     "reference": "Luke 2:8-20",
+     "verses": [
+      {
+       "chapter": 2,
+       "verse": 8,
+       "text": "There were shepherds in the same country staying in the field, and keeping watch by night over their flock."
+      },
+      {
+       "chapter": 2,
+       "verse": 9,
+       "text": "Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified."
+      },
+      {
+       "chapter": 2,
+       "verse": 10,
+       "text": "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people."
+      },
+      {
+       "chapter": 2,
+       "verse": 11,
+       "text": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord."
+      },
+      {
+       "chapter": 2,
+       "verse": 12,
+       "text": "This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”"
+      },
+      {
+       "chapter": 2,
+       "verse": 13,
+       "text": "Suddenly, there was with the angel a multitude of the heavenly army praising God, and saying,"
+      },
+      {
+       "chapter": 2,
+       "verse": 14,
+       "text": "“Glory to God in the highest,\non earth peace, good will toward men.”"
+      },
+      {
+       "chapter": 2,
+       "verse": 15,
+       "text": "When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.”"
+      },
+      {
+       "chapter": 2,
+       "verse": 16,
+       "text": "They came with haste, and found both Mary and Joseph, and the baby was lying in the feeding trough."
+      },
+      {
+       "chapter": 2,
+       "verse": 17,
+       "text": "When they saw it, they publicized widely the saying which was spoken to them about this child."
+      },
+      {
+       "chapter": 2,
+       "verse": 18,
+       "text": "All who heard it wondered at the things which were spoken to them by the shepherds."
+      },
+      {
+       "chapter": 2,
+       "verse": 19,
+       "text": "But Mary kept all these sayings, pondering them in her heart."
+      },
+      {
+       "chapter": 2,
+       "verse": 20,
+       "text": "The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them."
+      }
+     ]
+    }
+   ]
+  }
  ]
 }
